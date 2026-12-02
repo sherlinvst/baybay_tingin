@@ -14,7 +14,7 @@ FIGURES_DIR = REPORTS_DIR / "figures"
 METRICS_DIR = REPORTS_DIR / "metrics"
 
 # Images
-IMG_SIZE = 32
+IMG_SIZE = 64
 IMG_EXTS = {".png", ".jpg", ".jpeg", ".bmp"}
 
 # Hold-out
